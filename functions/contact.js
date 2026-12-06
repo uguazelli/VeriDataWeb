@@ -20,7 +20,15 @@ export async function onRequestPost(context) {
             });
         }
 
-        const { name, email, company, message, lang } = body;
+        const { name, email, company, message, lang, topic } = body;
+        const topics = new Map([
+            ["ai", "AI Implementation for Business"],
+            ["integration", "Integration & Automation"],
+            ["partnership", "Consulting partnership"]
+        ]);
+        const topicLabel = topics.get(topic);
+        const subjectName = typeof name === "string" ? name.replace(/[\r\n]+/g, " ").trim() : "";
+        const language = ["en", "pt", "es"].includes(lang) ? lang.toUpperCase() : "EN";
 
         // Basic validation
         if (!name || !email || !message) {
@@ -47,19 +55,17 @@ export async function onRequestPost(context) {
         const emailPayload = {
             from: `Veridata Pro Form <${fromEmail}>`,
             to: [toEmail],
-            reply_to: `${name} <${email}>`,
-            subject: `New Contact Submission [${lang ? lang.toUpperCase() : 'EN'}] - ${name}`,
-            html: `
-                <div style="font-family: sans-serif; line-height: 1.5; color: #333; max-width: 600px; margin: 0 auto; border: 1px solid #eee; padding: 20px; border-radius: 4px;">
-                    <h2 style="border-bottom: 1px solid #eee; padding-bottom: 10px; margin-top: 0; color: #111;">New Contact Submission</h2>
-                    <p style="margin: 10px 0;"><strong>Name:</strong> ${name}</p>
-                    <p style="margin: 10px 0;"><strong>Email:</strong> <a href="mailto:${email}">${email}</a></p>
-                    <p style="margin: 10px 0;"><strong>Company:</strong> ${company || "Not provided"}</p>
-                    <p style="margin: 10px 0;"><strong>Language context:</strong> ${lang ? lang.toUpperCase() : "EN"}</p>
-                    <p style="margin: 20px 0 5px 0;"><strong>Message:</strong></p>
-                    <div style="white-space: pre-wrap; background-color: #f9f9f9; padding: 15px; border-radius: 4px; border: 1px solid #e0e0e0; font-size: 0.95em;">${message}</div>
-                </div>
-            `
+            reply_to: email,
+            subject: `New Contact Submission [${language}]${topicLabel ? ' - ' + topicLabel : ''} - ${subjectName}`,
+            text: [
+                `Name: ${name}`,
+                `Email: ${email}`,
+                `Company: ${company || "Not provided"}`,
+                `Topic: ${topicLabel || "Not specified"}`,
+                `Language: ${language}`,
+                "",
+                message
+            ].join("\n")
         };
 
         // Fire request to Resend API

@@ -1,104 +1,44 @@
 <header class="site-header">
     <div class="header-container">
-        <div style="display: flex; align-items: center; gap: 0.5rem;">
-            <!-- Logo Icon or Image -->
-            <a href="index.html" class="header-logo">
-                <img src="assets/images/logo.png" alt="Veridata Pro Logo" data-relative-src="true">
-                <span>Veridata Pro</span>
-            </a>
-        </div>
-        <nav class="header-nav" aria-label="Primary navigation">
-            <a class="nav-link" href="index.html" data-i18n="header.home">Home</a>
-            <div class="nav-menu">
-                <button class="nav-link nav-menu-trigger" type="button" data-i18n="header.what_we_do" aria-haspopup="true">
-                    What We Do
-                </button>
-                <div class="nav-submenu">
-                    <a class="nav-submenu-link" href="ai-deployment.html" data-i18n="header.ai_deployment">AI Deployment</a>
-                    <a class="nav-submenu-link" href="forward-deployed-engineering.html" data-i18n="header.fde">Forward-Deployed Engineering</a>
-                    <a class="nav-submenu-link" href="integrations.html" data-i18n="header.integrations">Integration &amp; Automation</a>
-                    <a class="nav-submenu-link" href="odoo.html" data-i18n="header.odoo">Odoo</a>
-                    <a class="nav-submenu-link" href="healthcare-integration.html" data-i18n="header.healthcare">Healthcare Systems</a>
-                    <a class="nav-submenu-link" href="ai-whatsapp-crm-assistant.html" data-i18n="header.ai_whatsapp_crm">AI WhatsApp + CRM</a>
-                </div>
-            </div>
-            <a class="nav-link" href="case-studies.html" data-i18n="header.case_studies">Case Studies</a>
-            <a class="nav-link" href="how-we-work.html" data-i18n="header.how_we_work">How We Work</a>
-            <a class="nav-link" href="leadership.html" data-i18n="header.about">About</a>
-            <a class="nav-link" href="contact.html" data-i18n="header.contact">Contact</a>
-
-            <!-- Language Switcher -->
-            <div class="lang-switch">
-                <a href="index.html" id="lang-link-en" title="English" data-lang-link="true">EN</a>
-                <span>|</span>
-                <a href="pt/index.html" id="lang-link-pt" title="Português" data-lang-link="true">PT</a>
-                <span>|</span>
-                <a href="es/index.html" id="lang-link-es" title="Español" data-lang-link="true">ES</a>
-            </div>
+        <a href="index.html" class="header-logo">
+            <img src="assets/images/logo.png" alt="" width="32" height="24" data-relative-src="true">
+            <span>Veridata Pro</span>
+        </a>
+        <nav class="header-nav" aria-label="Primary navigation" data-i18n-label="nav.primary">
+            <a class="nav-link" href="ai-deployment.html" data-i18n="nav.ai">AI Implementation</a>
+            <a class="nav-link" href="integrations.html" data-i18n="nav.integration">Integration &amp; Automation</a>
+            <a class="nav-link" href="case-studies.html" data-i18n="nav.work">Case Studies</a>
+            <a class="nav-link" href="consulting-partners.html" data-i18n="nav.partners">For Consulting Firms</a>
         </nav>
-        <div class="header-actions">
-            <a href="contact.html" id="header-contact-btn" class="btn-small" data-i18n="header.bring_problem">
-                Talk through a problem
-            </a>
-            <!-- Mobile Menu Toggle -->
-            <button id="mobile-menu-open" class="mobile-menu-btn" type="button" aria-label="Open Mobile Menu">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        <div class="sales-header-actions">
+            <nav class="sales-languages" aria-label="Language" data-i18n-label="nav.language">
+                <a href="/en/" data-language="en" hreflang="en" lang="en" aria-label="English">EN</a>
+                <a href="/pt/" data-language="pt" hreflang="pt-BR" lang="pt-BR" aria-label="Português">PT</a>
+                <a href="/es/" data-language="es" hreflang="es" lang="es" aria-label="Español">ES</a>
+            </nav>
+            <a href="contact.html" class="btn-small sales-header-cta" data-i18n="nav.contact">Discuss your project</a>
+            <button type="button" class="sales-menu-button" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu" data-i18n-label="nav.open">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
             </button>
         </div>
     </div>
 </header>
-
-<!-- Mobile Menu Drawer -->
-<div id="mobile-menu" class="mobile-menu-overlay">
-    <!-- Backdrop -->
-    <div id="mobile-menu-backdrop" class="mobile-backdrop"></div>
-
-    <!-- Menu Content -->
-    <nav id="mobile-menu-content" class="mobile-menu-content" aria-label="Mobile navigation">
-        <div class="mobile-menu-header">
-            <div class="header-logo">
-                <img src="assets/images/logo.png" alt="Veridata Pro Logo" data-relative-src="true">
-                <span>Veridata Pro</span>
-            </div>
-            <button id="mobile-menu-close" class="mobile-menu-btn" type="button" aria-label="Close Mobile Menu">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
-            </button>
-        </div>
-
-        <div class="mobile-nav-links">
-            <a class="mobile-nav-link" href="index.html" data-i18n="header.home">Home</a>
-            <div class="mobile-nav-group">
-                <span class="mobile-nav-label" data-i18n="header.what_we_do">What We Do</span>
-                <a class="mobile-nav-link mobile-nav-sublink" href="ai-deployment.html" data-i18n="header.ai_deployment">AI Deployment</a>
-                <a class="mobile-nav-link mobile-nav-sublink" href="forward-deployed-engineering.html" data-i18n="header.fde">Forward-Deployed Engineering</a>
-                <a class="mobile-nav-link mobile-nav-sublink" href="integrations.html" data-i18n="header.integrations">Integration &amp; Automation</a>
-                <a class="mobile-nav-link mobile-nav-sublink" href="odoo.html" data-i18n="header.odoo">Odoo</a>
-                <a class="mobile-nav-link mobile-nav-sublink" href="healthcare-integration.html" data-i18n="header.healthcare">Healthcare Systems</a>
-                <a class="mobile-nav-link mobile-nav-sublink" href="ai-whatsapp-crm-assistant.html" data-i18n="header.ai_whatsapp_crm">AI WhatsApp + CRM</a>
-            </div>
-            <a class="mobile-nav-link" href="case-studies.html" data-i18n="header.case_studies">Case Studies</a>
-            <a class="mobile-nav-link" href="how-we-work.html" data-i18n="header.how_we_work">How We Work</a>
-            <a class="mobile-nav-link" href="leadership.html" data-i18n="header.about">About</a>
-            <a class="mobile-nav-link" href="contact.html" data-i18n="header.contact">Contact</a>
-        </div>
-
-        <!-- Language Switcher for Mobile -->
-        <div class="mobile-lang-switch">
-            <p class="mobile-lang-title" data-i18n="header.language_select">Language Select</p>
-            <div class="mobile-lang-links">
-                <a href="index.html" id="mobile-lang-link-en" data-lang-link="true">EN</a>
-                <span>|</span>
-                <a href="pt/index.html" id="mobile-lang-link-pt" data-lang-link="true">PT</a>
-                <span>|</span>
-                <a href="es/index.html" id="mobile-lang-link-es" data-lang-link="true">ES</a>
-            </div>
-        </div>
-
-        <div style="margin-top: 2.5rem;">
-            <a href="contact.html"
-                class="btn-primary" style="width: 100%;" data-i18n="header.bring_problem">
-                Talk through a problem
-            </a>
-        </div>
+<dialog class="sales-menu" id="mobile-menu" aria-label="Site menu" data-i18n-label="nav.menu">
+    <form method="dialog">
+        <button type="submit" class="sales-menu-close" aria-label="Close menu" data-i18n-label="nav.close" autofocus>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+    </form>
+    <nav class="sales-menu-links" aria-label="Primary navigation" data-i18n-label="nav.primary">
+        <a href="ai-deployment.html" data-i18n="nav.ai">AI Implementation</a>
+        <a href="integrations.html" data-i18n="nav.integration">Integration &amp; Automation</a>
+        <a href="case-studies.html" data-i18n="nav.work">Case Studies</a>
+        <a href="consulting-partners.html" data-i18n="nav.partners">For Consulting Firms</a>
+        <a href="contact.html" class="btn-primary" data-i18n="nav.contact">Discuss your project</a>
     </nav>
-</div>
+    <nav class="sales-languages" aria-label="Language" data-i18n-label="nav.language">
+        <a href="/en/" data-language="en" hreflang="en" lang="en" aria-label="English">EN</a>
+        <a href="/pt/" data-language="pt" hreflang="pt-BR" lang="pt-BR" aria-label="Português">PT</a>
+        <a href="/es/" data-language="es" hreflang="es" lang="es" aria-label="Español">ES</a>
+    </nav>
+</dialog>

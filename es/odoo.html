@@ -1,266 +1,54 @@
-<!DOCTYPE html>
-<html class="light" lang="es">
-
+<!doctype html>
+<html lang="es">
 <head>
-    <meta charset="utf-8" />
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>Integraciones y Automatización de Odoo &ndash; Veridata Pro</title>
-    <meta name="description"
-        content="Soporte de integración con Odoo para empresas que necesitan conectar Odoo con CRMs, ecommerce, finanzas, inventario, hojas de cálculo, APIs, almacenes y flujos internos sin traspasos manuales.">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Conecta Odoo con tu operación | Veridata Pro</title>
+    <meta name="description" content="Mantén pedidos, inventario y facturas sincronizados cuando Odoo comparte trabajo con una tienda virtual, un almacén o un sistema contable.">
     <link rel="canonical" href="https://veridatapro.com/es/odoo">
     <link rel="alternate" hreflang="en" href="https://veridatapro.com/en/odoo">
     <link rel="alternate" hreflang="pt-BR" href="https://veridatapro.com/pt/odoo">
     <link rel="alternate" hreflang="es" href="https://veridatapro.com/es/odoo">
     <link rel="alternate" hreflang="x-default" href="https://veridatapro.com/en/odoo">
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Organization",
-          "@id": "https://veridatapro.com/#organization",
-          "name": "Veridata Pro",
-          "url": "https://veridatapro.com/",
-          "logo": "https://veridatapro.com/assets/images/logo.png",
-          "sameAs": [
-            "https://www.linkedin.com/company/veridatapro"
-          ]
-        },
-        {
-          "@type": "Service",
-          "@id": "https://veridatapro.com/es/odoo#service",
-          "name": "Integraciones y Automatización de Odoo",
-          "description": "Soporte de integración alrededor de Odoo: integraciones por API, automatización de workflows, migración y sincronización de datos, lógica personalizada cuando sea necesario, manejo de errores, reintentos y traspaso a operación.",
-          "url": "https://veridatapro.com/es/odoo",
-          "provider": {
-            "@id": "https://veridatapro.com/#organization"
-          },
-          "serviceType": "Integraciones y Automatización de Odoo",
-          "areaServed": [
-            "Brazil",
-            "Latin America",
-            "United States",
-            "Canada"
-          ],
-          "audience": {
-            "@type": "BusinessAudience",
-            "audienceType": "Empresas que usan Odoo, pero todavía tienen trabajo manual, sistemas desconectados, exportaciones de reportes o integraciones frágiles"
-          }
-        },
-        {
-          "@type": "WebPage",
-          "@id": "https://veridatapro.com/es/odoo#webpage",
-          "url": "https://veridatapro.com/es/odoo",
-          "name": "Integraciones y Automatización de Odoo",
-          "description": "Soporte de integración con Odoo para empresas que necesitan conectar Odoo con CRMs, ecommerce, finanzas, inventario, hojas de cálculo, APIs, almacenes y flujos internos sin traspasos manuales.",
-          "inLanguage": "es",
-          "about": {
-            "@id": "https://veridatapro.com/es/odoo#service"
-          },
-          "isPartOf": {
-            "@id": "https://veridatapro.com/#website"
-          }
-        }
-      ]
-    }
-    </script>
-
-    <link href="https://fonts.googleapis.com" rel="preconnect" />
-    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
-    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
-    <link href="../assets/css/styles.css" rel="stylesheet">
-    <link rel="icon" type="image/x-icon" href="../assets/images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/sales.css">
+    <link rel="icon" href="../assets/images/favicon.ico">
 </head>
-
 <body>
     <div id="header-placeholder"></div>
-
-    <section class="hero-section bg-ink service-image-hero">
-        <div class="container">
-            <div class="service-hero-copy">
-                <span class="eyebrow">Integraciones con Odoo</span>
-                <h1 class="hero-title">Mantén Odoo conectado a la forma en que tu empresa realmente trabaja.</h1>
-                <p class="hero-lede">Odoo es útil cuando los sistemas alrededor acompañan el proceso. Veridata Pro
-                    conecta Odoo con CRMs, ecommerce, herramientas financieras, hojas de cálculo, APIs, almacenes y
-                    flujos internos para que tu equipo deje de copiar datos alrededor de Odoo.</p>
-                <p class="hero-stack-note">Es soporte de integración alrededor de Odoo, no un departamento completo de
-                    implementación Odoo.</p>
-                <a href="https://calendly.com/veridata/discovery" target="_blank" class="btn-primary">Agendar revisión
-                    gratuita de integración</a>
+    <main class="sales-main">
+        <section class="sales-intro">
+            <div class="sales-wrap">
+                <h1>Conecta Odoo con tu operación</h1>
+                <p class="sales-lede">Mantén pedidos, inventario y facturas sincronizados cuando Odoo comparte trabajo con una tienda virtual, un almacén o un sistema contable.</p>
+                <div class="sales-actions"><a class="btn-primary" href="contact.html?topic=integration">Hablemos de una integración</a><a class="sales-link" href="integrations.html">Integración y Automatización</a></div>
             </div>
-            <figure class="service-hero-media">
-                <img src="../assets/images/odoo_integrations.jpg"
-                    alt="Capa de integración de Odoo conectando Shopify, HubSpot, WhatsApp, hojas de cálculo, Stripe, finanzas, logística y APIs"
-                    width="1254" height="1254" loading="eager" decoding="async" fetchpriority="high">
-            </figure>
-        </div>
-    </section>
-
-    <section class="bg-paper">
-        <div class="container">
-            <span class="eyebrow">Cuando Odoo necesita ayuda</span>
-            <h2 class="section-title" style="margin-bottom: 2rem;">Odoo no debería convertirse en otro sistema manual.
-            </h2>
-            <p
-                style="font-size: 1.25rem; line-height: 1.6; max-width: none; margin-bottom: 4rem; color: var(--text-muted);">
-                El problema normalmente no es Odoo en sí. El problema es el trabajo desconectado alrededor.
-            </p>
-
-            <div class="signal-list">
-                <div class="problem-card">
-                    <span class="problem-number">L01</span>
-                    <h3 class="problem-title">Odoo está rodeado de trabajo manual.</h3>
-                    <p class="problem-desc">Ventas, finanzas, inventario y operaciones todavía dependen de formularios,
-                        exportaciones, emails, hojas de cálculo o WhatsApp para mantener Odoo actualizado.</p>
-                </div>
-                <div class="problem-card">
-                    <span class="problem-number">L02</span>
-                    <h3 class="problem-title">Los sistemas externos no sincronizan con confianza.</h3>
-                    <p class="problem-desc">Pedidos, facturas, clientes, inventario, pagos y estados llegan tarde,
-                        incompletos o con campos inconsistentes.</p>
-                </div>
-                <div class="problem-card">
-                    <span class="problem-number">L03</span>
-                    <h3 class="problem-title">Los reportes exigen limpieza manual.</h3>
-                    <p class="problem-desc">El equipo exporta hojas de cálculo, corrige duplicados y concilia totales
-                        porque el flujo de datos todavía no es confiable.</p>
+        </section>
+        <section class="sales-section">
+            <div class="sales-wrap">
+                <h2>Por dónde empezar</h2>
+                <div class="sales-rows">
+                    <article class="sales-row">
+                        <h3>Pedidos e inventario</h3>
+                        <div><p>Envía pedidos de la tienda a Odoo, comparte cambios de inventario con el canal de ventas y señala los pedidos que requieren intervención.</p></div>
+                    </article>
+                    <article class="sales-row">
+                        <h3>Facturas y pagos</h3>
+                        <div><p>Transfiere datos de facturación y pagos entre Odoo y los sistemas de finanzas, con una forma de conciliar excepciones.</p></div>
+                    </article>
+                    <article class="sales-row">
+                        <h3>Despacho y entregas</h3>
+                        <div><p>Envía pedidos al almacén o al transportista y devuelve el estado del despacho a Odoo.</p></div>
+                    </article>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <section class="bg-cream">
-        <div class="container">
-            <span class="eyebrow">Qué hacemos</span>
-            <h2 class="section-title" style="margin-bottom: 2rem;">Conectamos Odoo con los sistemas alrededor.</h2>
-            <p
-                style="font-size: 1.25rem; line-height: 1.6; max-width: none; margin-bottom: 4rem; color: var(--text-muted);">
-                Nos enfocamos en la capa de integración alrededor de Odoo, con lógica personalizada solo cuando el flujo
-                lo exige. También podemos apoyar a partners Odoo detrás de escena cuando necesitan capacidad de
-                integración.
-            </p>
-
-            <div class="grid-3">
-                <div class="tool-card">
-                    <h3 class="tool-title">Integraciones de Odoo por API y sistemas</h3>
-                    <p class="tool-desc">Conecta Odoo con CRMs, plataformas de ecommerce, sistemas financieros,
-                        almacenes, bases de datos, proveedores y herramientas internas.</p>
-                </div>
-                <div class="tool-card">
-                    <h3 class="tool-title">Automatización de workflows alrededor de Odoo</h3>
-                    <p class="tool-desc">Automatiza aprobaciones, notificaciones, formularios, traspasos por WhatsApp o
-                        email, colas de revisión y procesos operativos alrededor de Odoo.</p>
-                </div>
-                <div class="tool-card">
-                    <h3 class="tool-title">Migración, sincronización y ETL</h3>
-                    <p class="tool-desc">Mapea, limpia, valida, importa, sincroniza y concilia datos entre Odoo y los
-                        sistemas de los que depende tu empresa.</p>
-                </div>
-                <div class="tool-card">
-                    <h3 class="tool-title">Lógica personalizada de Odoo cuando sea necesario</h3>
-                    <p class="tool-desc">Agrega campos, módulos, reglas de negocio, vistas o comportamiento de API solo
-                        cuando la integración o el flujo lo requiera.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="dark-table-band">
-        <div class="container dark-table-inner">
-            <span class="dark-table-eyebrow">Qué recibes</span>
-            <h2 class="dark-table-title">Un camino claro del improviso al flujo confiable en Odoo.</h2>
-
-            <div class="dark-table-wrap">
-                <table class="dark-table">
-                    <thead>
-                        <tr>
-                            <th scope="col">Necesidad</th>
-                            <th scope="col">Qué entrega Veridata Pro</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <th scope="row">Tu equipo copia datos hacia Odoo desde formularios, ecommerce, CRM, hojas de
-                                cálculo o WhatsApp.</th>
-                            <td>Un flujo conectado con mapeo de campos, validación, responsabilidad clara y menos
-                                traspasos manuales.</td>
-                        </tr>
-                        <tr>
-                            <th scope="row">Odoo necesita sincronizar con ecommerce, finanzas, inventario, almacenes o
-                                sistemas internos.</th>
-                            <td>Integración por API, ETL o flujo asíncrono con logs, reintentos, manejo de errores y
-                                visibilidad de fallas.</td>
-                        </tr>
-                        <tr>
-                            <th scope="row">Necesitas migrar o limpiar datos antes de confiar en Odoo.</th>
-                            <td>Mapeo, limpieza, validación, importaciones controladas, reglas de sincronización y
-                                reportes de conciliación.</td>
-                        </tr>
-                        <tr>
-                            <th scope="row">Eres partner Odoo y necesitas capacidad de integración para un proyecto.
-                            </th>
-                            <td>Apoyo detrás de escena para APIs, automatización, flujos de datos y traspaso mientras
-                                mantienes la relación con el cliente.</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </div>
-    </section>
-
-    <section id="case-studies" class="bg-paper">
-        <div class="container">
-            <h2 class="section-title" style="margin-bottom: 3rem;">Cómo funciona en la práctica</h2>
-
-            <div class="testimonial-grid">
-                <div class="testimonial-card">
-                    <div class="testimonial-stars" aria-label="5 estrellas">★★★★★</div>
-                    <p class="testimonial-quote">"Se acabó la conciliación manual. Los sistemas ahora se hablan entre sí."</p>
-                    <p style="font-size: 0.875rem; color: var(--text-muted); line-height: 1.65; margin-bottom: 1.5rem;">Pedidos, facturas y actualizaciones de inventario se movían entre sistemas desconectados. Odoo tenía los datos, pero el equipo de operaciones todavía conciliaba manualmente entre plataformas. Conectamos la capa ecommerce, Odoo y el flujo de facturación en un único workflow monitoreado, con visibilidad de errores y seguimiento de estado.</p>
-                    <div class="testimonial-author">
-                        <div class="testimonial-name">Detalles anonimizados</div>
-                        <div class="testimonial-role">Distribuidora ecommerce · Brasil</div>
-                    </div>
-                </div>
-                <div class="testimonial-card">
-                    <div class="testimonial-stars" aria-label="5 estrellas">★★★★★</div>
-                    <p class="testimonial-quote">"Por primera vez, pudimos rastrear cada número hasta su origen."</p>
-                    <p style="font-size: 0.875rem; color: var(--text-muted); line-height: 1.65; margin-bottom: 1.5rem;">Las hojas de cálculo cubrían el espacio entre la herramienta de facturación y los reportes financieros. Los datos llegaban tarde, con huecos que nadie podía rastrear hasta una fuente. Reemplazamos el paso manual por un flujo estructurado de datos financieros — validación, manejo de excepciones y etapas de revisión incorporadas.</p>
-                    <div class="testimonial-author">
-                        <div class="testimonial-name">Corretora Rodriguez</div>
-                        <div class="testimonial-role">Firma de servicios profesionales · Brasil</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="bg-paper">
-        <div class="container" style="text-align: center; max-width: 720px;">
-            <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem;">Después del go-live, ¿quién se hace
-                cargo?</h3>
-            <p style="color: var(--text-muted); line-height: 1.7; margin-bottom: 1.5rem;">Mantenemos tus integraciones
-                en producción monitoreadas y resueltas antes de que se vuelvan un problema. <a
-                    href="how-we-work.html"
-                    style="color: var(--ink); font-weight: 600; text-decoration: underline; text-decoration-color: var(--accent);">Soporte
-                    Continuo de Integración &rarr;</a></p>
-        </div>
-    </section>
-
-    <section class="bg-ink text-center final-cta">
-        <div class="container" style="text-align: center;">
-            <h2 class="section-title">Si Odoo se está convirtiendo en otro sistema manual, arreglemos la capa de
-                integración.</h2>
-            <p class="hero-lede" style="margin: 0 auto 3rem auto;">Empieza por el proceso que más frena la operación.
-            </p>
-            <a href="https://calendly.com/veridata/discovery" target="_blank" class="btn-primary">Agendar revisión
-                gratuita de integración</a>
-        </div>
-    </section>
-
+        </section>
+    </main>
     <div id="footer-placeholder"></div>
     <script>window.resRoot = '../';</script>
-    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/main.js" defer></script>
 </body>
-
 </html>

@@ -8484,3 +8484,123 @@ body {
         border-bottom: 0;
     }
 }
+
+/* Shared sales navigation */
+.site-header .header-container {
+    max-width: 1280px;
+    gap: 1.25rem;
+}
+
+.site-header .header-nav {
+    display: flex;
+    gap: clamp(0.7rem, 1.25vw, 1.2rem);
+}
+
+.site-header .header-nav .nav-link {
+    font-size: 0.875rem;
+    padding-inline: 0;
+    white-space: nowrap;
+}
+
+.site-header .header-logo img,
+.site-footer .header-logo img {
+    object-fit: contain;
+    width: 2rem;
+}
+
+.sales-header-actions,
+.sales-languages {
+    display: flex;
+    align-items: center;
+    gap: 0.875rem;
+}
+
+.sales-languages {
+    gap: 0.25rem;
+    font-size: 0.8125rem;
+}
+
+.sales-languages a {
+    display: grid;
+    place-items: center;
+    min-width: 2rem;
+    min-height: 2.75rem;
+    color: var(--text-muted);
+}
+
+.sales-languages [aria-current] {
+    color: var(--ink);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 0.3em;
+}
+
+.site-header .sales-header-cta {
+    padding-inline: 0.875rem;
+    white-space: nowrap;
+}
+
+.sales-menu-button,
+.sales-menu-close {
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    background: transparent;
+    border: 0;
+    color: var(--ink);
+    cursor: pointer;
+}
+
+.sales-menu-button { display: none; }
+.sales-menu-close { display: grid; }
+
+.sales-menu {
+    position: fixed;
+    inset: 0 0 0 auto;
+    margin: 0;
+    width: min(100%, 24rem);
+    max-width: none;
+    height: 100%;
+    max-height: none;
+    padding: 1.125rem 1.5rem 2rem;
+    border: 0;
+    border-left: 1px solid var(--rule);
+    background: var(--surface);
+    color: var(--ink);
+}
+
+.sales-menu::backdrop { background: rgb(16 24 32 / 50%); }
+body:has(.sales-menu[open]) { overflow: hidden; }
+.sales-menu > form { display: flex; justify-content: end; }
+
+.sales-menu-links {
+    display: grid;
+    margin: 0.75rem 0 1.25rem;
+}
+
+.sales-menu-links a:not(.btn-primary) {
+    padding: 0.9rem 0;
+    border-bottom: 1px solid var(--rule);
+    color: var(--ink);
+    font-weight: 600;
+}
+
+.sales-menu-links a.active { color: var(--accent); }
+.sales-menu-links .btn-primary { margin-top: 1.25rem; justify-self: start; }
+
+.site-header a:focus-visible,
+.sales-menu :focus-visible,
+.site-footer a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+@media (max-width: 1099px) {
+    .site-header .header-nav,
+    .sales-header-actions .sales-languages,
+    .site-header .sales-header-cta {
+        display: none;
+    }
+
+    .sales-menu-button { display: grid; }
+}
