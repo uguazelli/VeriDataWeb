@@ -39,9 +39,9 @@
 <body>
     <div id="header-placeholder"></div>
     <main class="sales-main">
-        <section class="sales-intro sales-home-intro">
-            <div class="sales-wrap">
-                <div>
+        <section class="sales-home-intro">
+            <div class="sales-wrap sales-home-layout">
+                <div class="sales-home-copy">
                     <h1><span>Pon la IA a trabajar.</span> <span>Conecta los sistemas que ya usas.</span></h1>
                     <p class="sales-lede">Ayudamos a pequeñas empresas a usar IA en el día a día y a automatizar tareas como cargar pedidos en Odoo. Empieza por un proceso.</p>
                     <div class="sales-actions"><a class="btn-primary" href="contact.html">Hablemos de tu proyecto</a><a class="sales-link" href="https://calendly.com/veridata/discovery">Agenda una llamada</a></div>
@@ -58,6 +58,10 @@
                         <svg class="sales-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg>
                     </a>
                 </div>
+                <img class="sales-home-image" src="../assets/images/operations-studio.webp"
+                    srcset="../assets/images/operations-studio-small.webp 640w, ../assets/images/operations-studio.webp 1120w"
+                    sizes="(max-width: 860px) calc(100vw - 40px), (max-width: 1240px) 43vw, 510px"
+                    width="1120" height="840" fetchpriority="high" alt="">
             </div>
         </section>
         <section class="sales-section sales-proof">
@@ -91,7 +95,7 @@
                 </div>
             </div>
         </section>
-        <section class="sales-section sales-soft">
+        <section class="sales-section sales-home-close">
             <div class="sales-wrap sales-split">
                 <h2>¿Qué te gustaría mejorar?</h2>
                 <div>
